@@ -51,7 +51,7 @@ namespace TriangleTest
             catch (System.FormatException)
             {
                 hide_interface();
-                result.Text = "Введено некорерктное значение.\nВведите неотрицательное число.";
+                result.Text = "Введено некорректное значение.\nВведите неотрицательное число.";
                 return;
             }
 
